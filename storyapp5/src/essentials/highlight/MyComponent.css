@@ -1,0 +1,30 @@
+/* src/components/MyComponent.css */
+.container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+h2 {
+  color: #333;
+}
+
+.storybook-link {
+  display: block;
+  margin-top: 10px;
+  text-decoration: underline;
+  color: #007bff;
+}
+
+.storybook-button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
